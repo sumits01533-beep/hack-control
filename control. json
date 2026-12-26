@@ -1,7 +1,3 @@
-JSON
-
-
-{   
-  "enabled":false
-
-    }
+{
+  "enabled": false
+}
